@@ -1,4 +1,4 @@
-# Campus SDN Controller
+# SDN Controller Simulator
 
 A Python-based Software-Defined Networking project that centrally controls communication between university departments using **Mininet, Open vSwitch, OS-Ken, and OpenFlow 1.3**.
 
